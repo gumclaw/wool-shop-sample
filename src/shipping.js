@@ -1,1 +1,1 @@
-export const shippingDays = (country) => (country === "NZ" ? 2 : 7);
+export const shippingDays = (country) => (country === "NZ" ? 3 : 9);
